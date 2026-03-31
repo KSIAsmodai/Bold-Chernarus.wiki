@@ -9,3 +9,5 @@ The PVZ Mod Spawn System is a brilliant piece of coding that improves the spawni
 ### PVZ Mod Customizable Zombies & InediaInfectedAI
 This allows me to tweak the Zeds abilities and strengths/weaknesses - detailed and down to individual Zed types. I can (and have) added other mod Zeds to the server and this allows me to make them "special" & different from the normal DayZ Zeds. Inedia I only use for a few special tweaks and mainly for the forced body search and skinning function. Inedia unleashed on players can be brutal, I had to turn off a lot of switches, which is why I mainly use the PVZ Mod.
 
+TBC...
+
